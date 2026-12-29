@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+packaged-template.yaml
+.venv/
+layer/python/
+layer/requirements.txt
+test*
